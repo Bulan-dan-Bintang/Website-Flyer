@@ -1,0 +1,25 @@
+#### Domain #### (2026-04-26)
+
+https://ap.www.namecheap.com/
+User: Ina23Ina
+PW: Bintang&Bulan'
+
+#### GitHub-Page #### (2026-04-26)
+
+https://github.com/Bulan-dan-Bintang/Website-Flyer/
+User: Bulan-dan-Bintang
+PW: @nn3gr€T
+
+#### Developer PowerShell for VS 2022 ####
+
+🔄 Später PDF aktualisieren
+
+Neue PDF ersetzen:
+
+git add .
+git commit -m "update flyer pdf"
+git push
+
+Fertig.
+
+Kein QR-Neudruck.
